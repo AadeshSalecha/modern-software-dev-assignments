@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "score": {
+    "categories": {
+      "incident": {
+        "passed": 19,
+        "total": 19,
+        "failed": []
+      },
+      "regressions": {
+        "passed": 21,
+        "total": 21,
+        "failed": []
+      },
+      "compat": {
+        "passed": 6,
+        "total": 6,
+        "failed": []
+      }
+    },
+    "repair": 1.0,
+    "impact": {
+      "impact": 1.0
+    }
+  },
+  "seconds": 544.2,
+  "cost_usd": 0.711,
+  "requests": 61,
+  "by_model": {
+    "claude-sonnet-5-5+gpt-6.1-terra": {
+      "requests": 61,
+      "cost_usd": 0.711,
+      "input": 84137,
+      "output": 33722,
+      "cache_read": 2636395,
+      "cache_write": 61244,
+      "cache_write_1h": 0
+    }
+  },
+  "cost_by_model": {
+    "claude-sonnet-5-5": 0.4998,
+    "gpt-6.1-terra": 0.2112
+  },
+  "machine": "mac"
+}

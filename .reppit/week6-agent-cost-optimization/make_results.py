@@ -67,6 +67,8 @@ DESCRIPTIONS = collections.OrderedDict(
         ("v5a-nocodex", "After the audit, first version (commit e7ec9a4), run as uploaded (modes dropped) in the container while it was heavily loaded by the audit itself: every helper through its interpreter, preparation verified, a replacement of the release per stage of work, higher money lines."),
         ("v5c-nocodex", "After the audit, final version (commit d7999b9), run as uploaded (modes dropped) on a quiet machine. Container, no Codex: Haiku as second solver, Sonnet at effort low for the raw-file report."),
         ("v5d-nocodex", "The commit the zip is built from (1d6c3b5: lower money lines, the follow-up given two minutes at most), run as uploaded. Container, no Codex."),
+        ("v5a-starter-terra", "After the audit, first version (commit e7ec9a4), run as uploaded on the Mac with the real pairing: Sonnet, and `gpt-6.1-terra` as second solver and for the raw-file report."),
+        ("v5e-starter-terra", "The commit the zip is built from, run as uploaded on the Mac with the real pairing, two days later. The Mac was in Low Power Mode and busy with other work (load average above 30), so every session here was stopped at its time limit."),
     ]
 )
 
@@ -113,7 +115,8 @@ def transfer_section():
         "through Codex), `-nocodex` in the container, where Codex cannot start and the fallback",
         "sessions take over. `noexec-` is the kit of submission 3 with file modes dropped as an",
         "upload drops them (the preparation step cannot start); `v5fix-` the first fix of that;",
-        "`v5a-`/`v5c-` the versions after the audit, run as uploaded.",
+        "`v5a-`/`v5c-`/`v5d-` the versions after the audit, run as uploaded; `v5e-` the last of",
+        "them with the real pairing on the Mac while it was in Low Power Mode and loaded.",
         "",
         "| Setup | Run | Result | Repair | Impact | Cost | Requests | Time | Incident | Regr. | Compat |",
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",

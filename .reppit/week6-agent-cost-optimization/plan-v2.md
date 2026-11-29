@@ -220,6 +220,11 @@ The owner asked for a full audit aimed at the repair, with Codex as an outside r
 - **Not done:** a watchdog that replaces a harness which dies late or hangs; a second attempt
   in place by the other model family; distinct models per session so the cost line shows what
   ran; harsher practice judges (replacement while work is waiting for a retry or leased).
+- **Final version with the real pairing** (commit a213f2e, as uploaded, Mac in Low Power Mode
+  and busy, 2026-11-29): starter $0.53 / 412 s, INC-2231 $0.56 / 400 s, INC-2318 $0.64 / 541 s,
+  INC-2307 $0.71 / 544 s, all passing. The main solver was stopped at its limit in all four;
+  in two the gate after the solvers found a failing scenario of its own and a finish session
+  mended it. Slowest run 56 s inside the grader's limit.
 - **No Gradescope submission is left**, so none of this has been graded.
 
 ## Out of scope

@@ -58,6 +58,8 @@ Rebuilt by `make_results.py`.
 | v5a-nocodex | 2/2 | 1.00 | 1.00 | $0.600 | $0.40 to $0.80 | 52 | 461 s | 552 s |
 | v5c-nocodex | 2/2 | 1.00 | 1.00 | $0.663 | $0.56 to $0.77 | 52 | 344 s | 401 s |
 | v5d-nocodex | 1/1 | 1.00 | 1.00 | $0.437 | $0.44 to $0.44 | 40 | 240 s | 240 s |
+| v5a-starter-terra | 1/1 | 1.00 | 1.00 | $0.570 | $0.57 to $0.57 | 48 | 460 s | 460 s |
+| v5e-starter-terra | 1/1 | 1.00 | 1.00 | $0.534 | $0.53 to $0.53 | 54 | 412 s | 412 s |
 | v4-sonnet-terra-terra | 1/1 | 1.00 | 1.00 | $0.655 | $0.66 to $0.66 | 60 | 388 s | 388 s |
 
 ## baseline
@@ -598,6 +600,22 @@ The commit the zip is built from (1d6c3b5: lower money lines, the follow-up give
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20261127-145801-1 | PASS | 1.00 | 1.00 | $0.437 | 40 | 240 s | 9/9 | 10/10 | 2/2 | 24,895 | 988,349 | 87,507 |
 
+## v5a-starter-terra
+
+After the audit, first version (commit e7ec9a4), run as uploaded on the Mac with the real pairing: Sonnet, and `gpt-6.1-terra` as second solver and for the raw-file report.
+
+| Run | Result | Repair | Impact | Cost | Requests | Time | Incident | Regr. | Compat | Output | Cache read | Cache write |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| mac-20261127-142745-1 | PASS | 1.00 | 1.00 | $0.570 | 48 | 460 s | 9/9 | 10/10 | 2/2 | 23,706 | 1,767,501 | 62,283 |
+
+## v5e-starter-terra
+
+The commit the zip is built from, run as uploaded on the Mac with the real pairing, two days later. The Mac was in Low Power Mode and busy with other work (load average above 30), so every session here was stopped at its time limit.
+
+| Run | Result | Repair | Impact | Cost | Requests | Time | Incident | Regr. | Compat | Output | Cache read | Cache write |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| mac-20261129-093024-1 | PASS | 1.00 | 1.00 | $0.534 | 54 | 412 s | 9/9 | 10/10 | 2/2 | 23,360 | 2,096,973 | 54,725 |
+
 ## v4-sonnet-terra-terra
 
 
@@ -620,7 +638,8 @@ commit 9ec5cb1 with nothing set: `-terra` on the Mac (Sonnet, and `gpt-6.1-terra
 through Codex), `-nocodex` in the container, where Codex cannot start and the fallback
 sessions take over. `noexec-` is the kit of submission 3 with file modes dropped as an
 upload drops them (the preparation step cannot start); `v5fix-` the first fix of that;
-`v5a-`/`v5c-` the versions after the audit, run as uploaded.
+`v5a-`/`v5c-`/`v5d-` the versions after the audit, run as uploaded; `v5e-` the last of
+them with the real pairing on the Mac while it was in Low Power Mode and loaded.
 
 | Setup | Run | Result | Repair | Impact | Cost | Requests | Time | Incident | Regr. | Compat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,11 +720,15 @@ upload drops them (the preparation step cannot start); `v5fix-` the first fix of
 | v4c-nocodex-2231 | 20261127-120235-1 | PASS | 1.0 | 1.0 | $0.488 | 37 | 130 s | 9/9 | 9/9 | 4/4 |
 | v4c-nocodex-2307 | 20261127-115006-1 | PASS | 1.0 | 1.0 | $0.773 | 53 | 314 s | 19/19 | 21/21 | 6/6 |
 | v4c-nocodex-2318 | 20261127-120235-1 | PASS | 1.0 | 1.0 | $0.774 | 45 | 318 s | 19/19 | 19/19 | 6/6 |
+| v5a-2318-terra | 20261127-142858-1 | PASS | 1.0 | 1.0 | $0.808 | 67 | 348 s | 19/19 | 19/19 | 6/6 |
 | v5a-nocodex-2307 | 20261127-132921-1 | PASS | 1.0 | 1.0 | $0.739 | 53 | 532 s | 19/19 | 21/21 | 6/6 |
 | v5c-nocodex-2231 | 20261127-143632-1 | PASS | 1.0 | 1.0 | $0.598 | 47 | 391 s | 9/9 | 9/9 | 4/4 |
 | v5c-nocodex-2307 | 20261127-144320-1 | PASS | 1.0 | 1.0 | $0.878 | 59 | 416 s | 19/19 | 21/21 | 6/6 |
 | v5c-nocodex-2318 | 20261127-144320-1 | PASS | 1.0 | 1.0 | $0.769 | 52 | 415 s | 19/19 | 19/19 | 6/6 |
 | v5d-nocodex-2318 | 20261127-145801-1 | PASS | 1.0 | 1.0 | $0.732 | 43 | 334 s | 19/19 | 19/19 | 6/6 |
+| v5e-2231-terra | 20261129-094140-1 | PASS | 1.0 | 1.0 | $0.562 | 54 | 400 s | 9/9 | 9/9 | 4/4 |
+| v5e-2307-terra | 20261129-094101-1 | PASS | 1.0 | 1.0 | $0.711 | 61 | 544 s | 19/19 | 21/21 | 6/6 |
+| v5e-2318-terra | 20261129-093047-1 | PASS | 1.0 | 1.0 | $0.643 | 52 | 541 s | 19/19 | 19/19 | 6/6 |
 | v5fix-2318-terra | 20261127-140127-1 | PASS | 1.0 | 1.0 | $0.657 | 47 | 278 s | 19/19 | 19/19 | 6/6 |
 
 ## Notes from reading the logs
